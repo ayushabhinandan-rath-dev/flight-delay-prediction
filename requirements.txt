@@ -1,0 +1,12 @@
+﻿numpy
+pandas
+pyarrow
+scikit-learn
+imbalanced-learn
+lightgbm
+xgboost
+catboost
+shap
+matplotlib
+seaborn
+jupyter
